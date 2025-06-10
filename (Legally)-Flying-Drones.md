@@ -1,15 +1,18 @@
 > [!WARNING]
 > Unless otherwise noted, the information on this page was not written by a lawyer and should not be considered legal advice.
 
-# Flying Recreationally
+# Flying drones outdoors
+
 
 The Federal Aviation Administration (FAA) governs the flight of Small Unmanned Aircraft Systems (sUAS) in U.S. airspace (outdoors). See https://www.faa.gov/uas for more info.
+
+## Flying Recreationally
 
 As a researcher at an educational institution, you can fly your drones under the Exception for Recreational Flyers. You need to pass a test to obtain the TRUST certification. Read this carefully: https://www.faa.gov/uas/recreational_flyers
 
 Then, [click here](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) and follow the instructions to [Take TRUST](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates). Other students have had success using [Embry-Riddle](https://erau.edu/gaetz-aerospace-institute/faa-trust) as their test provider. The test is guided and takes approximately 15 minutes to complete.
 
-# Flying drones outdoors
+
 Both the Arlington and a majority of Fairfax campus are within the DC SFRA/FRZ, the latter of which is known as the No Drone Zone. The FRZ covers a 15-mile radius of Reagan Airport.
 
 In fact, it is nearly impossible to fly drones within the DMV: Northern Virginia (NoVa), Maryland, and D.C. area. There are airports, military bases, monuments, and the aforementioned SFRA and FRZ which were established following 9/11. It is one of the most heavily restricted airspaces in the U.S.
@@ -117,7 +120,7 @@ You're a first-time pilot, but you may also find the transition guide for Part 6
 
 But first, let's talk about the broad stuff you need to know to pass the test.
 
-# Passing the exam
+## Passing the exam
 
 You need to know:
 * All of the rules in Part 107 https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107
