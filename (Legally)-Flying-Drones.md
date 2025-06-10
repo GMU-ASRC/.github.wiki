@@ -13,7 +13,9 @@ As a researcher at an educational institution, you can fly your drones under the
 Then, [click here](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) and follow the instructions to [Take TRUST](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates). Other students have had success using [Embry-Riddle](https://erau.edu/gaetz-aerospace-institute/faa-trust) as their test provider. The test is guided and takes approximately 15 minutes to complete.
 
 
-# Places where you CAN'T fly
+
+
+## Places where you CAN'T fly
 
 Both the Arlington and a majority of Fairfax campus are within the DC SFRA/FRZ, the latter of which is known as the No Drone Zone. The FRZ covers a 15-mile radius of Reagan Airport.
 
