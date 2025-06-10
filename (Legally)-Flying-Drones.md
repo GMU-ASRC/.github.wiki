@@ -101,6 +101,8 @@ The FAA has outlined the steps here for flying under Part 107:
 https://www.faa.gov/uas/commercial_operators
 Basically, you need to 1) know the rules, 2) become a certified Drone Pilot, 3) have your drone registered, and 4) don't break the federal/state/local laws or violate any airspace restrictions.
 
+## Becoming a drone pilot
+
 To become a drone pilot, the FAA has this page for you:
 https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
 
@@ -114,6 +116,8 @@ That last one is the hard part.
 You're a first-time pilot, but you may also find the transition guide for Part 61 pilots helpful - The FAA has a way for Part 61 pilots (that's actual plane pilots) to get licensed to fly under Part 107, and they provide guidance on the more Part 107-specific stuff. See here for the info: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot#ech At the bottom of the page, you'll see two links to online training courses. Both are helpful. The second online training course can be taken even if you aren't a Part 61 pilot, so you can use it to study. 
 
 But first, let's talk about the broad stuff you need to know to pass the test.
+
+# Passing the exam
 
 You need to know:
 * All of the rules in Part 107 https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107
@@ -143,6 +147,8 @@ Actually, the FAA tells you all of the references the FAA expects you to know ab
 For the FAA exam and sample questions, you will be expected to refer to charts and figures in the Testing Supplement FAA-CT-8080-2H to answer the questions http://www.faa.gov/training_testing/testing/supplements/media/sport_rec_private_akts.pdf
 This will be provided on test day, but I recommend printing one out for study purposes. You won't be allowed to write in it or bring other material into the exam.
 
+## Study Materials
+
 The FAA also provides a single set of sample questions, but without explanations. Take these after you're done with all your other material, and use google if you're not yet confident you've got it right.
 https://www.faa.gov/faq/where-can-i-find-study-materials-part-107-aeronautical-knowledge-test
 https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/uag_questions.pdf
@@ -167,6 +173,8 @@ Once you're ready to take the exam, read through Step 2 here to register for an 
 Or read through this page: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
 
 WARNING: In case you missed it, passing the test does NOT allow you to register or fly a drone under Part 107! Passing the test lets you apply to become a Remote Pilot. Once you've passed the test and applied, you'll need to wait a couple weeks or so for the application to go through. If you fail, you'll need to wait at least 14 days to take it again, as well as let the testing center know you've failed in the past. You need a 70% to pass. See more about the what the testing process will be like in the ACS and FAA website.
+
+## Other resources
 
 For knowing where/when you're allowed to fly, you should not only rely on apps. However, there are a lot of apps available for knowing where/when to fly and for requesting LAANC:
 * Air Aware (replaces b4ufly)
