@@ -13,12 +13,20 @@ As a researcher at an educational institution, you can fly your drones under the
 Then, [click here](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) and follow the instructions to [Take TRUST](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates). Other students have had success using [Embry-Riddle](https://erau.edu/gaetz-aerospace-institute/faa-trust) as their test provider. The test is guided and takes approximately 15 minutes to complete.
 
 
+# Places where you CAN'T fly
+
 Both the Arlington and a majority of Fairfax campus are within the DC SFRA/FRZ, the latter of which is known as the No Drone Zone. The FRZ covers a 15-mile radius of Reagan Airport.
 
 In fact, it is nearly impossible to fly drones within the DMV: Northern Virginia (NoVa), Maryland, and D.C. area. There are airports, military bases, monuments, and the aforementioned SFRA and FRZ which were established following 9/11. It is one of the most heavily restricted airspaces in the U.S.
 
+> [!CAUTION]
+> To be very clear, most outdoor spaces near campus are in restricted airspaces. Even if you only fly a foot off the ground, you may be violating U.S. airspace.
+
 
 ## Places where you can fly
+Luckily, there are some very small pockets of land near us where the airspace opens up a bit.  
+But, even so, you still need to follow the rules of the jurisdiction and land/property owner.
+
 There are several locations where we typically fly:
 
 ### Athletic Fields @ Fairfax
@@ -100,16 +108,21 @@ Read the following VERY CAREFULLY and don't assume things. If I left something a
 14 CFR Part 107 is the section of the FAA regulations that governs flying drones non-recreationally.
 Not sure if you need Part 107? Read here: https://www.faa.gov/uas/recreational_flyers
 
-> Note: Research/education counts as "recreational" use. However, there are many caveats. Not sure? Ask me if your particular flight will be allowed under the recreational rules, or read the FAA guidelines very carefully! There are many caveats to the recreational rule.
+> Note: Research/education counts as "recreational" use. However, there are many caveats. Not sure? Ask a labmate with a Part 107 license if your particular flight will be allowed under the recreational rules, or read the FAA guidelines very carefully! There are many caveats to the recreational rule.
 
-The FAA has outlined the steps here for flying under Part 107:
+The FAA has outlined the steps here for flying under Part 107:  
 https://www.faa.gov/uas/commercial_operators
-Basically, you need to 1) know the rules, 2) become a certified Drone Pilot, 3) have your drone registered, and 4) don't break the federal/state/local laws or violate any airspace restrictions.
+
+Basically, you need to:
+1. Know the rules
+2. Become a certified Drone Pilot
+3. Have your drone registered
+4. Don't break the federal/state/local laws or violate any airspace restrictions.
 
 ## Becoming a drone pilot
 
-To become a drone pilot, the FAA has this page for you:
-https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
+To become a drone pilot, the FAA has this page for you:  
+https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot 
 
 Notably, to be a pilot, you must:
 * Be at least 16 years old
