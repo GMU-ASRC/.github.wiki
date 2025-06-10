@@ -52,3 +52,11 @@ Comments are not just for other people. They're invaluable when you stop working
 
 Avoid re-explaining your project by documenting it. Good documentation isn't easy, and you probably won't have perfect documentation on the first try. But you can't predict every question people will have, and you can't start improving your documentation unless you have a draft to share. So start documenting early and start getting feedback early, and maybe you'll be a little bit closer to the dream of never repeating yourself.
 
+# Contributing to the Wiki(s)
+
+Please consider the privacy of your lab-mates. These wiki pages are public on the internet. Do not post pictures of them here without their permission. Do not share email addresses here (instead link to their page if they're a professor, or direct readers to the Slack which is access controlled and has work email addresses of everyone).
+
+Additionally, some projects may be confidential, under NDA, or otherwise secret. Be aware of this when sharing details of projects, especially when posting pictures here. Sometimes pictures need to go through a pub-release or review process.
+
+Always remember: The internet never forgets.
+
