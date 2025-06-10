@@ -31,7 +31,19 @@ Github is where we store our git code repositories. We also store separate wikis
 
 Github also provides issue and bug tracking. This is great for reporting issues with code or documentation relating to anything in our Github repositories, especially if the bug or issue is too specific to be a Nifty task. However, larger-scale issues or enhancement requests on a Github repo might be tied to a Nifty task.
 
+Github has a feature called Organizations. They allow us to tie together all the repositories under the GMU-ASRC umbrella. The organization itself also has its own Wiki (you're here now) and Discussions pages.
+
 Github Discussions also act as a forum-like place for asking questions and getting answers from your lab-mates. If you want to ask a question and have the answer recorded for posterity (past the 90-day Slack limit), then consider asking it on either the [GMU-ASRC Organization Discussions](https://github.com/orgs/GMU-ASRC/discussions) (if your question is about general lab information), or the Discussions tab for the relevant Github code repo.
+
+Note: Github is not the same as Git! Git is the Version Control software that runs locally on your computer. Github is the remote server that holds a copy of the code for people to contribute to.
+
+> See Also:
+
+* [The list of repositories in the GMU-ASRC Github organization.](https://github.com/orgs/GMU-ASRC/repositories?type=source)
+* [Organization-level Discussions](https://github.com/orgs/GMU-ASRC/discussions)
+* [[Basics of Git Version Control Software]]
+* [[Contributing to GMU-ASRC code]]
+* [[How to contribute to GMU-ASRC wikis]]
 
 ## Zoom
 
