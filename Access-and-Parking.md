@@ -89,3 +89,7 @@ The GMU Office of Research Computing (ORC) provides some useful resources and se
   * Only Mason students can register for a gitlab.orc.gmu.edu account.
 
 For more information, see https://wiki.orc.gmu.edu/mkdocs/
+
+## Lab workstations and remote access
+
+Please message Kevin for access to the lab workstations.
