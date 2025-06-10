@@ -38,14 +38,27 @@ Github Discussions also act as a forum-like place for asking questions and getti
 Note: Github is not the same as Git! Git is the Version Control software that runs locally on your computer. Github is the remote server that holds a copy of the code for people to contribute to.
 
 > See Also:
-
-* [The list of repositories in the GMU-ASRC Github organization.](https://github.com/orgs/GMU-ASRC/repositories?type=source)
-* [Organization-level Discussions](https://github.com/orgs/GMU-ASRC/discussions)
-* [[Basics of Git Version Control Software]]
-* [[Contributing to GMU-ASRC code]]
-* [[How to contribute to GMU-ASRC wikis]]
+>
+> * [The list of repositories in the GMU-ASRC Github organization.](https://github.com/orgs/GMU-ASRC/repositories?type=source)
+> * [Organization-level Discussions](https://github.com/orgs/GMU-ASRC/discussions)
+> * [[Basics of Git Version Control Software]]
+> * [[Contributing to GMU-ASRC code]]
+> * [[How to contribute to GMU-ASRC wikis]]
 
 ## Zoom
 
 We use Zoom to host internal virtual meetings.
+
+# Spaces
+
+We operate out of 
+* The [MARC](https://marc.gmu.edu/) @ GMU's Fairfax campus (inside Research Hall)
+* The [FUSE](https://masonsquare.gmu.edu/fuse) @ GMU's Arlington campus
+
+Students may also be able to work on certain tasks at home, especially if the task does not require the use of a physical robot.
+
+> See Also:
+>
+> [[Access and Parking]]
+> [[Usage Policies & Guidelines]]
 
