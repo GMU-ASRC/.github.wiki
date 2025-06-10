@@ -66,7 +66,7 @@ Previously, the Cricket Fields at this park were closed and under construction. 
 
 ### Potomac Science Center
 
-Approximately 30 minutes south of Fairfax campus is the GMU Potomac Science Center (PSC), which is a facility along the Potomac riverbank. There is a small area just outside both the DC FRZ and the nearby Fort Belvoir Class D airspace (military airspace which you cannot obtain authorization to fly drones in) and DOD NSUFR.
+Approximately 30 minutes south of Fairfax campus is the [GMU Potomac Science Center](https://potomacsciencecenter.gmu.edu/) (PSC), which is a facility along the Potomac riverbank. There is a small area just outside both the DC FRZ and the nearby Fort Belvoir Class D airspace (military airspace which you cannot obtain authorization to fly drones in) and DOD NSUFR.
 
 The area in which we are allowed to fly is extremely small and difficult to demarcate, so avoid using this space unless all other options are exhausted. If you want to fly here, you must be chaperoned by someone with a Part 107.
 
@@ -150,16 +150,13 @@ The ACSCode tells you what the question is testing you on. When you take the exa
 
 The FAA won't tell you everything though.
 * Previous students had luck with this video: 
-	
-	
-	https://youtu.be/zB9qzXaQ72s
-	
-	From <https://keep.google.com/u/0/#home> 
-* 
+  * https://youtu.be/zB9qzXaQ72s
 * There's a lawyer who has a nice guide on how to get Part 107-ready. Keep in mind commercial pilots are often trying to get certified for commercial use, so some of his focus is on how to be a more effective commercial operator. It's not perfect, but this was a big part of how I got certified so quickly.
-		○ Study guide https://jrupprechtlaw.com/part-107-test-study-guide
-		○ Practice questions with answers & explanations https://jrupprechtlaw.com/part-107-knowledge-test/
-		○ Extra questions (hard, probably not necessary) https://jrupprechtlaw.com/part-107-test-questions-remote-pilot-knowledge-test/
+  * Study guide https://jrupprechtlaw.com/part-107-test-study-guide
+  * Practice questions with answers & explanations  
+    https://jrupprechtlaw.com/part-107-knowledge-test/
+  * Extra questions (hard, probably not necessary)  
+    https://jrupprechtlaw.com/part-107-test-questions-remote-pilot-knowledge-test/
 * 10 free questions https://pilotinstitute.com/quiz/part-107-practice-exam/
 * There are Youtube videos on part 107. Do some googling to find one you like.
 * There are paid resources and programs you can use if you want to spend money for it.
@@ -175,9 +172,11 @@ For knowing where/when you're allowed to fly, you should not only rely on apps. 
 * Air Aware (replaces b4ufly)
 * Air Control (provides LAANC)
 * AutoPylot
+
 Advanced:
-https://www.reddit.com/r/drones/comments/1dlbgpp/of_the_four_faaapproved_apps_which_is_your/
-https://www.thedronegirl.com/2024/02/01/meet-your-4-b4ufly-approved-service-providers/
+
+* https://www.reddit.com/r/drones/comments/1dlbgpp/of_the_four_faaapproved_apps_which_is_your/
+* https://www.thedronegirl.com/2024/02/01/meet-your-4-b4ufly-approved-service-providers/
 * Stratux
 * Avare
 * Airbuss
