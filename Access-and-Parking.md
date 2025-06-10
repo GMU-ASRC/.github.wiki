@@ -71,7 +71,7 @@ In our lab spaces, we have setup routers and WiFi access points with WPA2 securi
 
 Any Slack user in our workspace can invite others to join. We prefer if you use a `gmu.edu` email to sign up.
 
-Nifty access is managed by Cameron, Kevin, and Endi. Please message them for access.
+Nifty access is managed by Cameron, Kevin Z, and Endi. Please message them for access.
 
 ## Github
 
@@ -92,4 +92,4 @@ For more information, see https://wiki.orc.gmu.edu/mkdocs/
 
 ## Lab workstations and remote access
 
-Please message Kevin for access to the lab workstations.
+Please message Kevin Z for access to the lab workstations.
