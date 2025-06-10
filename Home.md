@@ -10,4 +10,4 @@ For information on a specific robot, click one of the links below.
 * [GMU Flockbots (2021)](https://cs.gmu.edu/~eclab/projects/robots/flockbots/pmwiki.php)
 * [[ELECFREAKS Cutebot]]
 * [Orbs](https://github.com/GMU-ASRC/orb_sitl)
-* [[Flight Baskets]]
+* [[Flight Baskets]] ([The KA Flight Basket utilizing UxV/35™](https://www.kairos82nd.com/uploads/files/250/Flight-Basket-Utilizing-UxV35DataSheetwebversion.pdf))
