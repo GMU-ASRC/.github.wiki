@@ -59,6 +59,6 @@ Students may also be able to work on certain tasks at home, especially if the ta
 
 > See Also:
 >
-> [[Access and Parking]]
-> [[Usage Policies & Guidelines]]
+> * [[Access and Parking]]
+> * [[Usage Policies & Guidelines]]
 
