@@ -3,9 +3,11 @@
 
 # Flying Recreationally
 
+The Federal Aviation Administration (FAA) governs the flight of Small Unmanned Aircraft Systems (sUAS) in U.S. airspace (outdoors). See https://www.faa.gov/uas for more info.
+
 As a researcher at an educational institution, you can fly your drones under the Exception for Recreational Flyers. You need to pass a test to obtain the TRUST certification. Read this carefully: https://www.faa.gov/uas/recreational_flyers
 
-Then, [click here](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) and follow the instructions to [Take TRUST](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates). Other students have had success using Embry-Riddle as their test provider. The test is guided and takes approximately 15 minutes to complete.
+Then, [click here](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) and follow the instructions to [Take TRUST](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates). Other students have had success using [Embry-Riddle](https://erau.edu/gaetz-aerospace-institute/faa-trust) as their test provider. The test is guided and takes approximately 15 minutes to complete.
 
 # Flying drones near campus
 Both the Arlington and a majority of Fairfax campus are within the DC SFRA/FRZ, the latter of which is known as the No Drone Zone. The FRZ covers a 15-mile radius of Reagan Airport.
@@ -20,13 +22,13 @@ The West Campus Field complex is just outside the DC FRZ, so it is possible to f
 
 However, you still need to clear a few things before flying there. You must:
 
-- [x] Fly recreationally or under Part 107 (see Flying Recreationally or Getting a Part 107).
-- [x] Be aware and compliant with Temporary Flight Restrictions (TFRs) and all other airspace restrictions.
-- [x] If your drone is over 255 grams or if you are flying under Part 107, your drone MUST be registered.
-- [x] Equip your drone with Remote I.D. as we do not have an FRIA on campus.
+- [x] Fly [recreationally](https://www.faa.gov/uas/recreational_flyers) or under [Part 107](https://www.faa.gov/uas/commercial_operators) (see [Flying Recreationally](https://github.com/GMU-ASRC/.github/wiki/(Legally)-Flying-Drones#flying-recreationally) or [Getting a Part 107](https://github.com/GMU-ASRC/.github/wiki/(Legally)-Flying-Drones#getting-a-part-107)).
+- [x] Be aware and compliant with Temporary Flight Restrictions ([TFRs](https://www.faa.gov/uas/getting_started/remote_id)) and [all other airspace restrictions](https://www.faa.gov/uas/getting_started/where_can_i_fly).
+- [x] If your drone is over 255 grams or if you are flying under Part 107, your drone [MUST be registered](https://www.faa.gov/uas/getting_started/register_drone).
+- [x] Equip your drone with [Remote I.D.](https://www.faa.gov/uas/getting_started/remote_id) as we do not have an [FRIA](https://www.faa.gov/uas/getting_started/remote_id/FRIA.pdf) on campus.
   * The only exception to this is if your drone is under 255 grams, is not registered (and therefore not being flown under Part 107), and has never had a functioning R.I.D. unit.
-- [x] Have previously notified E.H.S. of your intent to fly drones on campus and provided them a copy of your TRUST certificate or Part 107 License
-- [x] Have obtained a time slot from Facilities to use the George Mason Stadium (the track and field), or an adjacent field, and permission from them to fly drones there
+- [x] Have previously notified [E.H.S.](https://ehs.gmu.edu/) of your intent to fly drones on campus and provided them a copy of your TRUST certificate or Part 107 License
+- [x] Have obtained a time slot from Facilities to use the [George Mason Stadium](https://gomason.com/facilities/george-mason-stadium/4) (the track and field), or an adjacent field, and permission from them to fly drones there
 - [x] Ensure that your drone is safe to fly, will not fly away or lose control, or cause injury, harm, or property damage.
 
 A power outlet and `eduroam` WiFi are available at this location, and there are restrooms in the Field House nearby. A parking permit is required to park here.
@@ -35,15 +37,22 @@ A power outlet and `eduroam` WiFi are available at this location, and there are 
 
 Approximately 30 minutes from the Fairfax campus, there's a park with fields just outside both the DC FRZ and the Dulles Airport Class B airspace.
 
+Fairfax Lake Park is a Fairfax *county* park. The State of Virginia [prohibits localities from regulating drones](https://law.lis.virginia.gov/vacode/title15.2/chapter9/section15.2-926.3/), so Model Aircrafts and UAS (drones) are [allowed on Fairfax County Park Authority lands](https://www.fairfaxcounty.gov/parks/model-aircrafts-drones). So, you can fly in any Fairfax County park owned by the Park Authority, as long as you follow all other FAA and State regulations and obey the airspace restrictions.
+
+> [!WARNING]
+> The above paragraph applies to county/city-owned parks. Drones are [prohibited within Virginia State parks](https://law.lis.virginia.gov/admincode/title4/agency5/chapter30/section400/) unless [permitted by DCR](https://www.dcr.virginia.gov/state-parks/document/rules-drones.pdf).
+
+While most Fairfax parks are within the FRZ (No drone zone), Fairfax Lake has a number of fields that are in Class G airspace, outside the DC FRZ and Dulles airspace (but still within the DC SFRA).
+
 However, you still need to clear a few things before flying there. You must:
 
-- [x] Fly recreationally or under Part 107 (see Flying Recreationally or Getting a Part 107).
-- [x] Be aware and compliant with Temporary Flight Restrictions (TFRs) and all other airspace restrictions.
-- [x] If your drone is over 255 grams or if you are flying under Part 107, your drone MUST be registered.
-- [x] Equip your drone with Remote I.D. as FFX Lake Park is not an FRIA.
+- [x] Fly [recreationally](https://www.faa.gov/uas/recreational_flyers) or under [Part 107](https://www.faa.gov/uas/commercial_operators) (see [Flying Recreationally](https://github.com/GMU-ASRC/.github/wiki/(Legally)-Flying-Drones#flying-recreationally) or [Getting a Part 107](https://github.com/GMU-ASRC/.github/wiki/(Legally)-Flying-Drones#getting-a-part-107)).
+- [x] Be aware and compliant with Temporary Flight Restrictions ([TFRs](https://www.faa.gov/uas/getting_started/temporary_flight_restrictions)) and [all other airspace restrictions](https://www.faa.gov/uas/getting_started/where_can_i_fly).
+- [x] If your drone is over 255 grams or if you are flying under Part 107, your drone [MUST be registered](https://www.faa.gov/uas/getting_started/register_drone).
+- [x] Equip your drone with [Remote I.D.](https://www.faa.gov/uas/getting_started/remote_id) as FFX Lake Park is not an [FRIA](https://www.faa.gov/uas/getting_started/remote_id/FRIA.pdf).
   * The only exception to this is if your drone is under 255 grams, is not registered (and therefore not being flown under Part 107), and has never had a functioning R.I.D. unit.
-- [x] Find a clear field that is not in use by others.
-- [x] If you are flying in an adjacent area inside the Dulles Class B Airspace: have obtained authorization via LAANC.
+- [x] Find a clear [field](https://www.fairfaxcounty.gov/parks/sites/parks/files/Assets/documents/picnics/maps/lake-fairfax-park.pdf) that is not in use by others.
+- [x] If you are flying in an adjacent area inside the Dulles Class B Airspace: have obtained authorization via [LAANC](https://www.faa.gov/uas/getting_started/laanc).
 - [x] Ensure that your drone is safe to fly, will not fly away or lose control, or cause injury, harm, or property damage.
 
 There are multiple fields in the Class G airspace (unclassed, but still within DC SFRA) where you can fly your drones, the best of which is probably the Cricket Fields (Ultimate Fields on Google Maps). This site has some diagrams of the space: https://fairfaxultimate.org/lake-fairfax-park  
@@ -71,7 +80,7 @@ You must:
 
 - [x] Have filled out the [Facility Access form](https://form.jotform.com/210468396479066) and agree to the [XElevate Release of Claims and Terms and Conditions](https://xelevateus.com/release-of-claims-and-terms-and-conditions/).
 - [x] Have rented out space, or be attending an event, and comply with the rules of said event (some events require U.S. citizenship).
-- [x] Fly under Part 107 with a commercial license (see Getting a Part 107).
+- [x] Fly under Part 107 with a commercial license (see [Getting a Part 107](https://github.com/GMU-ASRC/.github/wiki/(Legally)-Flying-Drones#getting-a-part-107)).
 - [x] Be aware and compliant with Temporary Flight Restrictions (TFRs) and all other airspace restrictions.
 - [x] You are flying under Part 107, so your drone MUST be registered regardless of weight.
 - [x] Have a drone without Remote I.D., or have a drone with any onboard R.I.D. systems fully functional and active.
@@ -173,5 +182,9 @@ https://www.thedronegirl.com/2024/02/01/meet-your-4-b4ufly-approved-service-prov
 	• UASidekick
 	
 I should note that aside from the scary actual regulations, the FAA website has some more layman-friendly resources here: https://www.faa.gov/uas These should be easy reads, but their website isn't perfect, and some info/pages are more easily found through Google. Use these pages as a supplement to the actual regulations. To be clear, sticking to faa.gov pages is NOT ENOUGH to get ready for the test.
+
+# Flying indoors
+
+The FAA does not regulate indoor drone flight.
 
 
