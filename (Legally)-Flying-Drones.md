@@ -95,7 +95,7 @@ Read the following VERY CAREFULLY and don't assume things. If I left something a
 14 CFR Part 107 is the section of the FAA regulations that governs flying drones non-recreationally.
 Not sure if you need Part 107? Read here: https://www.faa.gov/uas/recreational_flyers
 
-	Note: Research/education counts as "recreational" use. However, there are many caveats. Not sure? Ask me if your particular flight will be allowed under the recreational rules, or read the FAA guidelines very carefully! There are many caveats to the recreational rule.
+> Note: Research/education counts as "recreational" use. However, there are many caveats. Not sure? Ask me if your particular flight will be allowed under the recreational rules, or read the FAA guidelines very carefully! There are many caveats to the recreational rule.
 
 The FAA has outlined the steps here for flying under Part 107:
 https://www.faa.gov/uas/commercial_operators
@@ -105,37 +105,39 @@ To become a drone pilot, the FAA has this page for you:
 https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot
 
 Notably, to be a pilot, you must:
-	• Be at least 16 years old
-	• Be able to read, speak, write, and understand English
-	• Be in a physical and mental condition to safely fly a drone
-	• Pass the initial aeronautical knowledge exam: "Unmanned Aircraft General – Small (UAG)"
+* Be at least 16 years old
+* Be able to read, speak, write, and understand English
+* Be in a physical and mental condition to safely fly a drone
+* Pass the initial aeronautical knowledge exam: "Unmanned Aircraft General – Small (UAG)"
 
 That last one is the hard part.
 You're a first-time pilot, but you may also find the transition guide for Part 61 pilots helpful - The FAA has a way for Part 61 pilots (that's actual plane pilots) to get licensed to fly under Part 107, and they provide guidance on the more Part 107-specific stuff. See here for the info: https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot#ech At the bottom of the page, you'll see two links to online training courses. Both are helpful. The second online training course can be taken even if you aren't a Part 61 pilot, so you can use it to study. 
 
 But first, let's talk about the broad stuff you need to know to pass the test.
+
 You need to know:
-	• All of the rules in Part 107 https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107
-	• Some of the rules, regulations, and definitions of Part 61, 71, 47, 48, and others.
-	• How to read aviation maps and weather reports and understand aviation lingo
-	• How to find out if you're allowed to fly in a particular region or request clearance
-	• When you're allowed to fly
-	• If you and your helpers are in good mental/physical condition to fly
-	• How to use your drone safely
-	• How to act when things go wrong
+* All of the rules in Part 107 https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107
+* Some of the rules, regulations, and definitions of Part 61, 71, 47, 48, and others.
+* How to read aviation maps and weather reports and understand aviation lingo
+* How to find out if you're allowed to fly in a particular region or request clearance
+* When you're allowed to fly
+* If you and your helpers are in good mental/physical condition to fly
+* How to use your drone safely
+* How to act when things go wrong
+
 You don't need to know:
-	• Morse code
-	• NATO alphabet (although it helps)
-	• How to fly a plane
-	• How to talk to a tower
-	• How to fly a drone well
+* Morse code
+* NATO alphabet (although it helps)
+* How to fly a plane
+* How to talk to a tower
+* How to fly a drone well
 
 The FAA provides some handy materials on studying for the exam. The most helpful one aside from the previously mentioned interactive trainings would be the Part 107 small UAS guide which can be found alongside other materials here: https://www.faa.gov/uas/resources/policy_library#107
 If you are looking for information, check these:
-	• Part 107 / Remote Pilot Study Guide https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf 
-	• Chart User's Guide https://aeronav.faa.gov/user_guide/cug-complete_20250220.pdf
-	• Pilot's Handbook of Aeronautical Knowledge (PHAK) https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak
-	• Aeronautical Information Manual (AIM) https://www.faa.gov/air_traffic/publications/atpubs/aim_html/
+* Part 107 / Remote Pilot Study Guide https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf 
+* Chart User's Guide https://aeronav.faa.gov/user_guide/cug-complete_20250220.pdf
+* Pilot's Handbook of Aeronautical Knowledge (PHAK) https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak
+* Aeronautical Information Manual (AIM) https://www.faa.gov/air_traffic/publications/atpubs/aim_html/
 Actually, the FAA tells you all of the references the FAA expects you to know about in the Airman Certifications Standards, Appendix 4: References https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf
 
 For the FAA exam and sample questions, you will be expected to refer to charts and figures in the Testing Supplement FAA-CT-8080-2H to answer the questions http://www.faa.gov/training_testing/testing/supplements/media/sport_rec_private_akts.pdf
@@ -147,20 +149,20 @@ https://www.faa.gov/sites/faa.gov/files/training_testing/testing/test_questions/
 The ACSCode tells you what the question is testing you on. When you take the exam, you'll get a bunch of codes telling you what codes you were deficient on. Those codes are explained in the Airman Certification Standards here: https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf
 
 The FAA won't tell you everything though.
-	• Previous students had luck with this video: 
+* Previous students had luck with this video: 
 	
 	
 	https://youtu.be/zB9qzXaQ72s
 	
 	From <https://keep.google.com/u/0/#home> 
-	• 
-	• There's a lawyer who has a nice guide on how to get Part 107-ready. Keep in mind commercial pilots are often trying to get certified for commercial use, so some of his focus is on how to be a more effective commercial operator. It's not perfect, but this was a big part of how I got certified so quickly.
+* 
+* There's a lawyer who has a nice guide on how to get Part 107-ready. Keep in mind commercial pilots are often trying to get certified for commercial use, so some of his focus is on how to be a more effective commercial operator. It's not perfect, but this was a big part of how I got certified so quickly.
 		○ Study guide https://jrupprechtlaw.com/part-107-test-study-guide
 		○ Practice questions with answers & explanations https://jrupprechtlaw.com/part-107-knowledge-test/
 		○ Extra questions (hard, probably not necessary) https://jrupprechtlaw.com/part-107-test-questions-remote-pilot-knowledge-test/
-	• 10 free questions https://pilotinstitute.com/quiz/part-107-practice-exam/
-	• There are Youtube videos on part 107. Do some googling to find one you like.
-	• There are paid resources and programs you can use if you want to spend money for it.
+* 10 free questions https://pilotinstitute.com/quiz/part-107-practice-exam/
+* There are Youtube videos on part 107. Do some googling to find one you like.
+* There are paid resources and programs you can use if you want to spend money for it.
 	
 Keep in mind that a big part of being a pilot is knowing where to find information, or at least know how to look for it. Don't limit yourself to the resources here, and understand that a lot of the material you'll find may or may not be relevant to you. Being good at finding and filtering information will help you a lot.
 
@@ -170,16 +172,16 @@ Or read through this page: https://www.faa.gov/uas/commercial_operators/become_a
 WARNING: In case you missed it, passing the test does NOT allow you to register or fly a drone under Part 107! Passing the test lets you apply to become a Remote Pilot. Once you've passed the test and applied, you'll need to wait a couple weeks or so for the application to go through. If you fail, you'll need to wait at least 14 days to take it again, as well as let the testing center know you've failed in the past. You need a 70% to pass. See more about the what the testing process will be like in the ACS and FAA website.
 
 For knowing where/when you're allowed to fly, you should not only rely on apps. However, there are a lot of apps available for knowing where/when to fly and for requesting LAANC:
-	• Air Aware (replaces b4ufly)
-	• Air Control (provides LAANC)
-	• AutoPylot
+* Air Aware (replaces b4ufly)
+* Air Control (provides LAANC)
+* AutoPylot
 Advanced:
 https://www.reddit.com/r/drones/comments/1dlbgpp/of_the_four_faaapproved_apps_which_is_your/
 https://www.thedronegirl.com/2024/02/01/meet-your-4-b4ufly-approved-service-providers/
-	• Stratux
-	• Avare
-	• Airbuss
-	• UASidekick
+* Stratux
+* Avare
+* Airbuss
+* UASidekick
 	
 I should note that aside from the scary actual regulations, the FAA website has some more layman-friendly resources here: https://www.faa.gov/uas These should be easy reads, but their website isn't perfect, and some info/pages are more easily found through Google. Use these pages as a supplement to the actual regulations. To be clear, sticking to faa.gov pages is NOT ENOUGH to get ready for the test.
 
