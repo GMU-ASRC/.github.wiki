@@ -9,7 +9,7 @@ As a researcher at an educational institution, you can fly your drones under the
 
 Then, [click here](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates) and follow the instructions to [Take TRUST](https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates). Other students have had success using [Embry-Riddle](https://erau.edu/gaetz-aerospace-institute/faa-trust) as their test provider. The test is guided and takes approximately 15 minutes to complete.
 
-# Flying drones near campus
+# Flying drones outdoors
 Both the Arlington and a majority of Fairfax campus are within the DC SFRA/FRZ, the latter of which is known as the No Drone Zone. The FRZ covers a 15-mile radius of Reagan Airport.
 
 In fact, it is nearly impossible to fly drones within the DMV: Northern Virginia (NoVa), Maryland, and D.C. area. There are airports, military bases, monuments, and the aforementioned SFRA and FRZ which were established following 9/11. It is one of the most heavily restricted airspaces in the U.S.
@@ -185,6 +185,30 @@ I should note that aside from the scary actual regulations, the FAA website has 
 
 # Flying indoors
 
-The FAA does not regulate indoor drone flight.
+The FAA does not regulate indoor drone flight.  
+Instead, it is up to the property owner whether you are allowed to fly inside.
+
+GMU has invested in spaces for drone research so that students may perform limited testing of blimps, drones, model aircraft, and other unmanned aircraft systems indoors.
+
+However, just because you can legally fly drones indoors, doesn't mean you can ignore pre-flight checklists or flaunt safety considerations.
+
+* Ensure that you are wearing the proper PPE.
+* Ensure that your attire is appropriate: that you are not wearing dangly accessories and that your hair will not get caught in propellers.
+* Ensure that your actions will not cause others harm.
+* Ensure that your drone will not damage others' property.
+* Ensure that others nearby are aware of the risks associated with being near drones, and that they are aware of your flight activities.
+* Ensure that batteries are being charged and handled safely and are stored in a safe, fire-resistant location. Never leave charging batteries unsupervised.
+* Ensure that you have a failsafe plan.
+* Ensure that you understand what failsafe actions your drone will execute should a failsafe event occur.
+* Ensure that you are able to manually initiate a failsafe (i.e. disarm your drone) at all times.
+* Ensure that you have visual line-of-sight (VLoS) to your drone at all times.
+
+Additionally,
+
+* Consider filming or logging all tests, experiments, and procedures. If the drone is powered on, a camera or other logging device should be recording.
+  * This helps you determine what went wrong, and is often a good backup to have to show your superiors if something does go wrong and you no longer have the demo that you wanted to present.
+* Consider that GPS and magnetometer/compass signals are weaker indoors. Your flight plans and failsafes and pre-arm checks may fail without GPS.
+* It is strongly recommended that, unless you are ready to fly your drone, either keep the battery unplugged or keep the propellers off of the drone.
+* Consider keeping all personnel out of the same room as the drone. The MARC and FUSE high-bay area both have thick glass walls for you to hide behind.
 
 
