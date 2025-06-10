@@ -68,7 +68,10 @@ If you decide to street park or park in a nearby location in Arlington, please h
 
 For the most part, only Mason students can be given a physical Mason ID keycard or digital Mason ID. Thus, only Mason students can get keycard access to the building.
 
-If you are a Mason student with a Patriot Pass / NetID (a gmu.edu email) and a G-Number, please fill out [this form](https://forms.gle/2tcKRxyFhdfQNJte9) and notify Cameron or Endi that you've filled it out (the form won't automatically notify us of your response).
+If you are a Mason student with a Patriot Pass / NetID (a gmu.edu email) and a G-Number, please fill out the appropriate form, and notify Cameron or Endi that you've filled it out (the form won't automatically notify us of your response).
+
+* [FUSE student prox/HID access form](https://forms.gle/2tcKRxyFhdfQNJte9)
+* MARC student prox/HID access form
 
 # Wifi and Internet
 
