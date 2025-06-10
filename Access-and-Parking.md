@@ -69,8 +69,23 @@ In our lab spaces, we have setup routers and WiFi access points with WPA2 securi
 
 ## Slack, Nifty
 
+Any Slack user in our workspace can invite others to join. We prefer if you use a `gmu.edu` email to sign up.
+
+Nifty access is managed by Cameron, Kevin, and Endi. Please message them for access.
+
 ## Github
 
-## Hopper
+Github access is currently being managed by https://github.com/kenblu24/. They can be reached on Slack or via email. 
 
-## ORC Gitlab
+Some repositories do not require explicit access to work on. For example, the https://github.com/GMU-ASRC/neuroswarm and https://github.com/kenblu24/RobotSwarmSimulator repositories are not accepting collaborators. Instead, those looking to contribute to these repos should fork the repository, create a branch for the contribution with changes, and submit a pull request.
+
+## Hopper & ORC Gitlab
+
+The GMU Office of Research Computing (ORC) provides some useful resources and services.
+
+* Argo and Hopper (newer) are high-performance computing clusters which can be used by students for faculty-sponsored research.
+  * You need to apply for access and complete a training course before you can use the cluster.
+* ORC runs their own Gitlab instance for hosting Git repositories.
+  * Only Mason students can register for a gitlab.orc.gmu.edu account.
+
+For more information, see https://wiki.orc.gmu.edu/mkdocs/
