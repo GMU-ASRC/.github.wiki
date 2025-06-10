@@ -38,7 +38,29 @@ There are on-premises parking garages with bridge/stairwell access to the FUSE. 
 You can purchase a permit which will let you park in a garage for the whole semester.
 See: https://transportation.gmu.edu/arlington-campus/#arlington-students
 
-If you have a Fairfax General permit or higher, you can apply to convert your parking pass to an Arlington Vernon Smith garage (sometimes referred to as just "Smith garage") permit.
+If you have a Fairfax General permit or higher, you can apply to convert your parking pass to an Arlington Vernon Smith garage (sometimes referred to as just "Smith garage") permit. See the <kbd><samp>Student Parking</samp> > <samp>Supplemental Parking Permits</samp></kbd> here: https://transportation.gmu.edu/arlington-campus/#arlington-students
+
+<details><summary>Instructions for Vernon Smith Garage Parkers</summary>
+After your supplementary parking pass has been approved or if you have purchased a permit for the Smith garage, you will need to pick up your proximity access keycard in person. Visit the Mason Square Parking Services Office in Van Metre Hall, Room 219.
+
+When you pick up your Vernon Smith garage pass, park in Vernon Smith garage (attached to Van Metre and the FUSE via a skyway), or under Van Metre hall. Avoid parking in the "FUSE PARKING" garage as Mason Parking will not be able to validate your parking.
+
+This information will be given to you upon receiving keycard access to the Vernon Smith garage (Smith garage):
+
+[Parking Map (PDF)](https://transportation.gmu.edu/wp-content/uploads/ParkingMapArl.pdf)
+
+> Location Address: 3434 Washington Blvd, Arlington 3351, VA
+>
+> This parking garage has two entrances/exits as it shows on the diagram. When you enter to the garage, please tap the access card reader where it shows on the diagram. You must tap the access card at all times, <b> even when the gate is up </b>. If you are having issues with the access card, please hit the help button on the screen for assistance, and when someone responds to you, provide the card number that shows on the actual access card, either the 4 or 5 digits.
+>
+> Just in case you have pulled a ticket upon entering the garage and when you exit if your access card doesn't work, hit the help button on the screen and speak with someone and under no circumstances should you pay, since you already purchased a semester permit.
+>
+> Please park at any of the GMU spaces on any floor where the sign says "faculty and staff" even if it doesn't say "student".
+>
+> If you have any issues, please hit the help button on the screen.
+>
+> -- Mason Square Parking Services.
+</details>
 
 If you decide to street park or park in a nearby location in Arlington, please heed all parking notices to avoid getting ticketed or towed. Remember: If a parking spot is too good to be true, look extra hard for parking notices.
 
