@@ -17,6 +17,8 @@ Both the Arlington and a majority of Fairfax campus are within the DC SFRA/FRZ, 
 
 In fact, it is nearly impossible to fly drones within the DMV: Northern Virginia (NoVa), Maryland, and D.C. area. There are airports, military bases, monuments, and the aforementioned SFRA and FRZ which were established following 9/11. It is one of the most heavily restricted airspaces in the U.S.
 
+
+## Places where you can fly
 There are several locations where we typically fly:
 
 ### Athletic Fields @ Fairfax
