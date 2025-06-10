@@ -54,7 +54,7 @@ Avoid re-explaining your project by documenting it. Good documentation isn't eas
 
 # Contributing to the Wiki(s)
 
-Please consider the privacy of your lab-mates. These wiki pages are public on the internet. Do not post pictures of them here without their permission. Do not share email addresses here (instead link to their page if they're a professor, or direct readers to the Slack which is access controlled and has work email addresses of everyone).
+Please consider the privacy of your lab-mates. Some project wikis are public on the internet. Do not post pictures of them without their permission. Do not share email addresses here (instead link to their page if they're a professor, or direct readers to the Slack which is access controlled and has work email addresses of everyone).
 
 Additionally, some projects may be confidential, under NDA, or otherwise secret. Be aware of this when sharing details of projects, especially when posting pictures here. Sometimes pictures need to go through a pub-release or review process.
 
