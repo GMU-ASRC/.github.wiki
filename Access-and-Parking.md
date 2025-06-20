@@ -35,6 +35,9 @@ See the GMU Parking & Transportation page here: https://transportation.gmu.edu/a
 
 There are on-premises parking garages with bridge/stairwell access to the FUSE. All three connected garages offer pay parking with different rates for each. Note that we cannot purchase validations for students due to certain policies. The parking office is also unable to issue validations for the "FUSE PARKING" garage under any circumstances, but they have the power to issue validations for the Van Metre and attached Vernon Smith garage.
 
+4 Hour Limit Paid Public Parking - 1 min walk away
+https://maps.app.goo.gl/xV5svC8owpbiCbCR6
+
 You can purchase a permit which will let you park in a garage for the whole semester.
 See: https://transportation.gmu.edu/arlington-campus/#arlington-students
 
