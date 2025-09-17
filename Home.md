@@ -21,7 +21,7 @@ If you're new to the lab, check out [[Onboarding]].
 * This track serves as a transitional phase between ground-based swarm experiments and aerial deployments. We use GPS to simulate onboard sensing behaviors: by tracking drone positions in space, we can artificially determine when a drone would "see" another drone in front of it. This allows us to prototype sensor-driven rules before fully integrating physical sensors into the hardware.
 
 
-4.  Spiking Neural Networks (SNNs) for Robot Swarms (ASRC - #neuromorphic): 
+4.  [Spiking Neural Networks (SNNs) for Robot Swarms](https://github.com/GMU-ASRC/neuroswarm) (ASRC - #neuromorphic): 
 * Team Lead: Kevin
 * This project explores how SNNs, a biologically-inspired type of artificial neural network, can be used to generate novel behaviors in autonomous drone swarms by defining a target group behavior (e.g., milling, dispersal, diffusion), and tasking the SNN with learning rules that guide individual agents toward achieving that outcome.
 
