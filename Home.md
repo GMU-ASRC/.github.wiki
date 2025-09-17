@@ -7,7 +7,7 @@ PI: [Cameron Nowzari](https://ece.gmu.edu/profiles/cnowzari).
 If you're new to the lab, check out [[Onboarding]].
 
 ## Current Projects
-1.  Ground Robot Swarms - TurboPi Emergent Behavior Discovery (ASRC - #turbopi):
+1.  [Ground Robot Swarms - TurboPi Emergent Behavior Discovery](https://github.com/GMU-ASRC/turbopi) (ASRC - #turbopi):
 * Team Lead: Ricky 
  * The TurboPis are a simple platform for discovering and implementing new behaviors. We have successfully produced a milling behavior, diffusion, and clustering on the TurboPis but need help finding what else they are capable of and how they can be upgraded to create even more interesting behaviors.
 
