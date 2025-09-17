@@ -12,7 +12,7 @@ If you're new to the lab, check out [[Onboarding]].
  * The TurboPis are a simple platform for discovering and implementing new behaviors. We have successfully produced a milling behavior, diffusion, and clustering on the TurboPis but need help finding what else they are capable of and how they can be upgraded to create even more interesting behaviors.
 
 2. Drone Control Without GPS - Simulations & programming (ASRC - #drone-and-orbs): 
-* Team Lead: Ricky
+* Team Lead: TJ
 * Similar to the ground robot project, we want to analyze what the drones are capable of so that we can then explore what behaviors we can get them to produce first in simulation, and later in the real-world
 
 
