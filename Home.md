@@ -1,6 +1,6 @@
 Welcome to the [@GMU-ASRC](https://github.com/GMU-ASRC) wiki!
 
-This is the wiki for the <b>Autonomous Swarm Robotics Club</b> (ASRC), a research division under the [Create Lab](https://ece.gmu.edu/profiles/cnowzari) @ [GMU](https://www.gmu.edu/).  
+This is the wiki for the <b>Autonomous Swarm Robotics Club</b> (ASRC), a research division under the [CREATE Lab](https://ece.gmu.edu/profiles/cnowzari) @ [GMU](https://www.gmu.edu/).  
 PI: [Cameron Nowzari](https://ece.gmu.edu/profiles/cnowzari).
 
 ## General Info
