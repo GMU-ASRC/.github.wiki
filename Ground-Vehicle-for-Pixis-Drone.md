@@ -35,4 +35,50 @@ Pixis Drones is working with George Mason University (GMU) to develop a ground 
 * Spraying a white dot of paint, or
 * Placing a metal washer at each location, based on a 1-meter spaced layout derived from show flight plans.
 
+## Past Commercial Evaluation
+Pixis previously evaluated commercial UGV solutions — including systems capable of painting entire football fields — but found them to be:
+* Too expensive for practical deployment
+* Over-engineered relative to the specific, repeatable needs of drone grid marking
+* Non-portable for field crews working across varied and rugged locations
+
+This led to a shift toward custom development with an academic partner focused on agility, simplicity, and cost-efficiency.
+
+
+## GMU Collaboration Scope
+The ongoing collaboration with GMU targets the development of a UGV with these core features:
+
+Capability | Description
+-- | --
+Autonomous Navigation | Moves along a predefined rectangular grid at 1-meter intervals
+Precision Marking Tool | Switchable between spray paint or washer-drop mechanism
+Simple Mission Upload | Accepts grid dimensions, offset, and orientation from Pixis flight files
+Compact, Rugged Design | Operable on grass, gravel, and light slopes; transportable by crew
+Sub-Decimeter Accuracy | Without reliance on high-cost enterprise positioning systems
+Human-Safe Obstacle Sensing | Basic proximity awareness for operational safety
+
+
+
+## Operational Benefits
+Benefit | Description
+-- | --
+Reduced Labor | Minimizes need for manual spacing and placement work
+Faster Grid Builds | Speeds up setup during compressed show timelines
+Higher Precision | Consistent, repeatable marker placement at exact intervals
+Standardized Layouts | Supports consistent results across varying sites and teams
+Scalable Efficiency | Key enabler for operating 1,000–2,000 drone shows in 2026 and beyond
+
+
+## Next Steps
+#### 1. Prototype Testing
+Begin field trials with GMU prototype on a 10x10 meter test grid to assess reliability and marker accuracy
+
+#### 2. Data Integration
+Develop export tools to push Pixis grid data (e.g., CSV or JSON) into the robot’s mission planner
+#### 3. Operationalization
+Prepare for pilot deployment of the robot on medium-scale shows (200–500 drones) by late 2025
+#### 4. Scalability Roadmap
+Refine system to support full-grid builds of up to 2,000 drones by end of Q1 2026
+
+## Conclusion
+The current manual grid-building process remains reliable but is increasingly unsustainable as Pixis prepares to scale to 2,000 drones by Q1 2026. Past commercial robotic solutions proved too costly and overbuilt for our needs. By developing a customized grid-marking robot with GMU, Pixis is pursuing a scalable, cost-effective solution that enhances precision, reduces setup time, and positions the company as a leader in operational field automation. Successful implementation will improve crew efficiency, support larger shows, and set the foundation for long-term deployment scalability.
 
