@@ -25,7 +25,7 @@ If you're new to the lab, check out [[Onboarding]].
 * Team Lead: Kevin
 * This project explores how SNNs, a biologically-inspired type of artificial neural network, can be used to generate novel behaviors in autonomous drone swarms by defining a target group behavior (e.g., milling, dispersal, diffusion), and tasking the SNN with learning rules that guide individual agents toward achieving that outcome.
 
-5. Pixis Drone Placement Robot (ASRC - #pixis-robot): 
+5. [Pixis Drone Placement Robot](https://github.com/GMU-ASRC/.github/wiki/Ground-Vehicle-for-Pixis-Drone) (ASRC - #pixis-robot): 
 * Team Lead: Cameron
 * Design and develop a ground robot that facilitates the placement of many drones in a grid formation in preparation for drone light shows.
 
