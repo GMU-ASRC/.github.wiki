@@ -82,3 +82,7 @@ Refine system to support full-grid builds of up to 2,000 drones by end of Q1 202
 ## Conclusion
 The current manual grid-building process remains reliable but is increasingly unsustainable as Pixis prepares to scale to 2,000 drones by Q1 2026. Past commercial robotic solutions proved too costly and overbuilt for our needs. By developing a customized grid-marking robot with GMU, Pixis is pursuing a scalable, cost-effective solution that enhances precision, reduces setup time, and positions the company as a leader in operational field automation. Successful implementation will improve crew efficiency, support larger shows, and set the foundation for long-term deployment scalability.
 
+
+
+Link: 
+https://pixisdrones.com/shows/college-and-professional-sports/los-angeles-dodgers-1965-world-series-champions-drone-show
