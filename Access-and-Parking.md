@@ -98,11 +98,11 @@ In our lab spaces, we have setup routers and WiFi access points with WPA2 securi
 
 Any Slack user in our workspace can invite others to join. We prefer if you use a `gmu.edu` email to sign up.
 
-Nifty access is managed by Cameron, Kevin Z, and Endi. Please message them for access.
+Nifty access is managed by Cameron and Kevin Z. Please message them for access.
 
 ## Github
 
-Github access is currently being managed by https://github.com/kenblu24/. They can be reached on Slack or via email. 
+Github access is currently being managed by Kevin Z on Slack and Adith (Gagan Manjunatha) https://github.com/SirBlobby. They can be reached on Slack or via email. 
 
 Some repositories do not require explicit access to work on. For example, the https://github.com/GMU-ASRC/neuroswarm and https://github.com/kenblu24/RobotSwarmSimulator repositories are not accepting collaborators. Instead, those looking to contribute to these repos should fork the repository, create a branch for the contribution with changes, and submit a pull request.
 
