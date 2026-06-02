@@ -59,7 +59,7 @@ Development of capabilities to enable a single human to control multiple robots 
 ***
 
 
-## Robot-Specific pages
+# Robot-Specific pages
 For information on a specific robot, click one of the links below.
 * [HiWonder TurboPi](https://github.com/GMU-ASRC/turbopi)
 * [Edison Robot v3](https://github.com/GMU-ASRC/edison)
