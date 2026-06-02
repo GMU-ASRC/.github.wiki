@@ -1,46 +1,62 @@
 Welcome to the [@GMU-ASRC](https://github.com/GMU-ASRC) wiki!
 
-This is the wiki for the <b>Autonomous Swarm Robotics Club</b> (ASRC), a research division under the [CREATE Lab](https://ece.gmu.edu/profiles/cnowzari) @ [GMU](https://www.gmu.edu/).  
+This is the wiki for the <b>Autonomous Swarm Robotics Center</b> (ASRC), a research division under the [CREATE Lab](https://ece.gmu.edu/profiles/cnowzari) @ [GMU](https://www.gmu.edu/).  
 PI: [Cameron Nowzari](https://ece.gmu.edu/profiles/cnowzari).
 
 ## General Info
 If you're new to the lab, check out [[Onboarding]].
 
-## Current Projects
-1.  [Ground Robot Swarms - TurboPi Emergent Behavior Discovery](https://github.com/GMU-ASRC/turbopi) (ASRC - #turbopi):
-* Team Lead: Ricky 
- * The TurboPis are a simple platform for discovering and implementing new behaviors. We have successfully produced a milling behavior, diffusion, and clustering on the TurboPis but need help finding what else they are capable of and how they can be upgraded to create even more interesting behaviors.
+# Software-heavy Projects
 
-2. [Drone Control Without GPS - Simulations & programming](https://github.com/GMU-ASRC/IR-Sensor-Characterization/wiki/VIO-Optical-flow-information) (ASRC - #drone-and-orbs): 
-* Team Lead: TJ
-* Similar to the ground robot project, we want to analyze what the drones are capable of so that we can then explore what behaviors we can get them to produce first in simulation, and later in the real-world
+## Spiking Neural Network (SNN) Swarm Defense
+Lead: **Kevin Z**
+
+Train SNNs for a defensive swarm playing against human adversaries.
+
+**Slack Channels:**
+* `#farp`: General talk about using our in-house simulator to find swarm defenses.
+* `#neuromorphic`: Using SNNs to find swarm behaviors for defense.
+
+## Human-Swarm Interaction (HSI) for Defense
+Lead: **Shantanu Bhattacharjee**
+
+Design a leader robot (with sophisticated sensors) and follower robots (simple sensors) to work as a team against human adversaries.
+
+**Slack Channel:** `#farp`
+
+## Game Design: AstroSwarm
+Lead: **Gagan "Adith" Manjunatha**
+
+Designing a playable game to support simulation-heavy research projects like the ones above. The game
+should make it much easier and fun to collective the large amounts of human-generated data
+needed by the simulation teams.
+
+**Slack Channel:** `#astroswarm`
 
 
-3. Drone Control Using GPS - Drone Control for Emergent Behaviors (ASRC - #drone-and-orbs): 
-* Team Lead: Ricky
-* This track serves as a transitional phase between ground-based swarm experiments and aerial deployments. We use GPS to simulate onboard sensing behaviors: by tracking drone positions in space, we can artificially determine when a drone would "see" another drone in front of it. This allows us to prototype sensor-driven rules before fully integrating physical sensors into the hardware.
+# Hardware-heavy Projects
+## TurboPi
+Lead: **Logan Teyema**
+
+Research, Design, and Deployment of TurboPi robot swarms in the lab.
+
+**Slack Channels:**
+* `#turbopi`: Deploying swarms to validate emergent behaviors found by the software teams.
+* `#turbopi2`: Researching and developing improvements for or replacements of the TurboPi robots.
+
+## Quanser Multi-Robot System
+Lead: **Michael Abayneh**
+
+Advanced Multi-robot system for validating sophisticated robot algorithms.
+
+## Command and Control of Drone (Orb) Swarms
+Lead: **Luis Anchundia**
+
+Development of capabilities to enable a single human to control multiple robots simultaneously.
 
 
-4.  [Spiking Neural Networks (SNNs) for Robot Swarms](https://github.com/GMU-ASRC/neuroswarm) (ASRC - #neuromorphic): 
-* Team Lead: Kevin
-* This project explores how SNNs, a biologically-inspired type of artificial neural network, can be used to generate novel behaviors in autonomous drone swarms by defining a target group behavior (e.g., milling, dispersal, diffusion), and tasking the SNN with learning rules that guide individual agents toward achieving that outcome.
 
-5. [Pixis Drone Placement Robot](https://github.com/GMU-ASRC/.github/wiki/Ground-Vehicle-for-Pixis-Drone) (ASRC - #pixis-robot): 
-* Team Lead: Sammy
-* Design and develop a ground robot that facilitates the placement of many drones in a grid formation in preparation for drone light shows.
-
-6. Chronic Pain Analysis (ASRC - #pain-analysis): 
-* Team Lead: Shan
-* Develop a learning algorithm to uncover how we can determine levels of pain by considering considering all bio-social factors. 
-
-7. Improving Emergent Swarm Video Game (ASRC - #simulation): 
-* Team Lead: Etsub
-* We are aiming at improving the current version of our game simulator by play-testing it, documenting what changes should be made, and recoding the game on Unity. 
-
-8. Raytheon Competition (RDC): 
-* Team Lead: Meah
-* The Raytheon AVC challenges students with the design, implementation, integration, and test of complex system of systems. This year, the competition involves having a drone autonomously fly over an environment, detect a target, communicate its position to a ground vehicle, and landing on the ground vehicle as it moves to that location.
-
+***
 
 
 ## Robot-Specific pages
