@@ -1,3 +1,5 @@
+# General Safety Awareness Email
+
 Please see this email from George Mason's Environmental Health & Safety team regarding battery safety and 3D printer safety.
 
 ***
@@ -33,3 +35,16 @@ Environmental Health and Safety
 https://ehs.gmu.edu/
 
 Leanne Wright, MPH, CSP
+
+---
+
+# Battery Safety
+
+WIP
+
+# Purchasing 18650 Lithium Ion Batteries
+
+WIP
+
+https://www.reddit.com/r/18650masterrace/comments/qp21o8/buying_18650_batteries_start_here/
+http://batteries.parametrek.com/index.html?size=18650&features=button%20top,protected
