@@ -70,4 +70,4 @@ For information on a specific robot, click one of the links below.
 
 # Parking Services
 GMU offers supplemental parking to GMU students with a fairfax pass
-The link can be found here:[https://form.jotform.com/242006003596145]
+The link can be found [here:](https://form.jotform.com/242006003596145)
