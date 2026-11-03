@@ -6,6 +6,8 @@ PI: [Cameron Nowzari](https://ece.gmu.edu/profiles/cnowzari).
 ## General Info
 If you're new to the lab, check out [[Onboarding]].
 
+# Project List
+
 # Software-heavy Projects
 
 ## Spiking Neural Network (SNN) Swarm Defense
@@ -14,15 +16,15 @@ Lead: **Kevin Z**
 Train SNNs for a defensive swarm playing against human adversaries.
 
 **Slack Channels:**
-* `#farp`: General talk about using our in-house simulator to find swarm defenses.
-* `#neuromorphic`: Using SNNs to find swarm behaviors for defense.
+* `#farp`: For discussing any solutions to the FARP problem, including use of SNN controllers, simulations, and evolutionary learning
+* `#neuromorphic`: General SNN discussion.
 
 ## Human-Swarm Interaction (HSI) for Defense
 Lead: **Shantanu Bhattacharjee**
 
 Design a leader robot (with sophisticated sensors) and follower robots (simple sensors) to work as a team against human adversaries.
 
-**Slack Channel:** `#farp`
+**Slack Channel:** `#farp` for discussing any solutions to the FARP problem, including use of leader-follower and human-controlled systems.
 
 ## Game Design: AstroSwarm
 Lead: **Gagan "Adith" Manjunatha**
@@ -33,16 +35,14 @@ needed by the simulation teams.
 
 **Slack Channel:** `#astroswarm`
 
-
+-----
 # Hardware-heavy Projects
 ## TurboPi
-Lead: **Logan Teyema**
+Lead: **Kevin Zhu**
 
-Research, Design, and Deployment of TurboPi robot swarms in the lab.
+Maintaining and improving the design and ease-of-use of a small (20cm) ground vehicle for use in swarm experiments.
 
-**Slack Channels:**
-* `#turbopi`: Deploying swarms to validate emergent behaviors found by the software teams.
-* `#turbopi2`: Researching and developing improvements for or replacements of the TurboPi robots.
+**Slack Channel:** `#turbopi` for all discussion related to simulating, maintaining, deploying, and developing the TurboPi platform.
 
 ## Quanser Multi-Robot System
 Lead: **Michael Abayneh**
@@ -50,11 +50,45 @@ Lead: **Michael Abayneh**
 Advanced Multi-robot system for validating sophisticated robot algorithms.
 
 ## Command and Control of Drone (Orb) Swarms
-Lead: **Luis Anchundia**
+Lead: **Kevin Zhu**  
+Key Personnel: TJ Fletcher, Luis Anchundia
 
-Development of capabilities to enable a single human to control multiple robots simultaneously.
+Implementing swarming behaviors on low-cost, no-GPS quadcopter platforms.
+
+**Slack Channel:** `#drones-and-orbs`
+
+-----
+
+# Senior Design Projects
+
+These projects are being worked on by undergraduate students connected to the lab.
+
+## Firefighting project
+
+One-sentence summary goes here
+
+Key Students: Meah Chambers, Luis Anchundia
+
+## YARR: Yet Another Research Robot
+
+One-sentence summary goes here
+
+Key Students: Logan Teyema
+
+## Event SLAM
+
+One-sentence summary goes here
+
+Key students: TJ Fletcher
 
 
+-----
+
+# Control Theory
+
+## Good-enough Control
+
+PI: **Cameron Nowzari**
 
 ***
 
