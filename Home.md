@@ -77,7 +77,7 @@ Key Students: Logan Teyema
 
 ## Event SLAM
 
-One-sentence summary goes here
+Project consisting of Event based pose estimation algorithm development.
 
 Key students: TJ Fletcher
 
