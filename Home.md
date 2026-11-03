@@ -47,7 +47,9 @@ Maintaining and improving the design and ease-of-use of a small (20cm) ground ve
 ## Quanser Multi-Robot System
 Lead: **Michael Abayneh**
 
-Advanced Multi-robot system for validating sophisticated robot algorithms.
+Advanced Multi-robot system for validating sophisticated robot algorithms
+
+**Slack Channel:** `#quanser` for discussion related to the QBot Platform, QDrone2, and the Quanser Simulator.
 
 ## Command and Control of Drone (Orb) Swarms
 Lead: **Kevin Zhu**  
