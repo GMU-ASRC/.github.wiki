@@ -92,31 +92,6 @@ In our lab spaces, we have setup routers and WiFi access points with WPA2 securi
 > [!CAUTION]
 > <b>NB</b>: WPA2/3 access points are inherently less secure than the managed WPA2-Enterprise networks mentioned above, and may in some cases provide access to other MASON-internal network resources. It is <b>your responsibility</b> to keep your devices secure and <b>avoid disseminating or sharing the passkey</b>. Take this seriously. We have had no major issues so far, so take the necessary precautions to avoid causing any.
 
-# Software & Service Access
+# Software and Service
 
-## Slack, Nifty
-
-Any Slack user in our workspace can invite others to join. We prefer if you use a `gmu.edu` email to sign up.
-
-Nifty access is managed by Cameron and Kevin Z. Please message them for access.
-
-## Github
-
-Github access is currently being managed by Kevin Z on Slack and Adith (Gagan Manjunatha) https://github.com/SirBlobby. They can be reached on Slack or via email. 
-
-Some repositories do not require explicit access to work on. For example, the https://github.com/GMU-ASRC/neuroswarm and https://github.com/kenblu24/RobotSwarmSimulator repositories are not accepting collaborators. Instead, those looking to contribute to these repos should fork the repository, create a branch for the contribution with changes, and submit a pull request.
-
-## Hopper & ORC Gitlab
-
-The GMU Office of Research Computing (ORC) provides some useful resources and services.
-
-* Argo and Hopper (newer) are high-performance computing clusters which can be used by students for faculty-sponsored research.
-  * You need to apply for access and complete a training course before you can use the cluster.
-* ORC runs their own Gitlab instance for hosting Git repositories.
-  * Only Mason students can register for a gitlab.orc.gmu.edu account.
-
-For more information, see https://wiki.orc.gmu.edu/mkdocs/
-
-## Lab workstations and remote access
-
-Please message Kevin Z for access to the lab workstations.
+Please see [[Lab Computing Resources]] for getting access to software and our internal communications i.e. Slack, Nifty, GitHub
