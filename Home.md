@@ -6,60 +6,59 @@ PI: [Cameron Nowzari](https://ece.gmu.edu/profiles/cnowzari).
 ## General Info
 If you're new to the lab, check out [[Onboarding]].
 
-# Project List
+<br><br>
+<div align="center" style="text-align: center;"> <h1> Project List </h1> </div>
 
 # Software-heavy Projects
 
 ## Spiking Neural Network (SNN) Swarm Defense
-Lead: **Kevin Z**
+Lead: **Kevin Z**  
+Slack: `#farp` `#neuromorphic`
 
 Train SNNs for a defensive swarm playing against human adversaries.
 
-**Slack Channels:**
-* `#farp`: For discussing any solutions to the FARP problem, including use of SNN controllers, simulations, and evolutionary learning
-* `#neuromorphic`: General SNN discussion.
-
 ## Human-Swarm Interaction (HSI) for Defense
-Lead: **Shantanu Bhattacharjee**
+Lead: **Shantanu Bhattacharjee**  
+Slack: `#farp`
 
 Design a leader robot (with sophisticated sensors) and follower robots (simple sensors) to work as a team against human adversaries.
 
-**Slack Channel:** `#farp` for discussing any solutions to the FARP problem, including use of leader-follower and human-controlled systems.
-
 ## Game Design: AstroSwarm
-Lead: **Gagan "Adith" Manjunatha**
+Lead: **Gagan "Adith" Manjunatha**  
+Slack: `#astroswarm`
 
 Designing a playable game to support simulation-heavy research projects like the ones above. The game
 should make it much easier and fun to collective the large amounts of human-generated data
 needed by the simulation teams.
 
-**Slack Channel:** `#astroswarm`
 
 -----
+
+<br>
+
 # Hardware-heavy Projects
 ## TurboPi
-Lead: **Kevin Zhu**
+Lead: **Kevin Zhu**  
+Slack: `#turbopi`
 
 Maintaining and improving the design and ease-of-use of a small (20cm) ground vehicle for use in swarm experiments.
 
-**Slack Channel:** `#turbopi` for all discussion related to simulating, maintaining, deploying, and developing the TurboPi platform.
-
 ## Quanser Multi-Robot System
-Lead: **Michael Abayneh**
+Lead: **Michael Abayneh**  
+Slack: `#quanser`
 
-Advanced Multi-robot system for validating sophisticated robot algorithms
-
-**Slack Channel:** `#quanser` for discussion related to the QBot Platform, QDrone2, and the Quanser Simulator.
+Advanced Multi-robot system for validating sophisticated robot algorithms for QBot Platform, QDrone2, and the Quanser Simulator.
 
 ## Command and Control of Drone (Orb) Swarms
 Lead: **Kevin Zhu**  
-Key Personnel: TJ Fletcher, Luis Anchundia
+Key Personnel: TJ Fletcher, Luis Anchundia  
+Slack: `#drones-and-orbs`
 
 Implementing swarming behaviors on low-cost, no-GPS quadcopter platforms.
 
-**Slack Channel:** `#drones-and-orbs`
-
 -----
+
+<br>
 
 # Senior Design Projects
 
@@ -86,6 +85,8 @@ Key students: TJ Fletcher
 
 -----
 
+<br>
+
 # Control Theory
 
 ## Good-enough Control
@@ -93,7 +94,7 @@ Key students: TJ Fletcher
 PI: **Cameron Nowzari**
 
 ***
-
+<br>
 
 # Robot-Specific pages
 For information on a specific robot, click one of the links below.
@@ -104,6 +105,5 @@ For information on a specific robot, click one of the links below.
 * [Orbs](https://github.com/GMU-ASRC/orb_sitl)
 * [[Flight Baskets]] ([The KA Flight Basket utilizing UxV/35™](https://www.kairos82nd.com/uploads/files/250/Flight-Basket-Utilizing-UxV35DataSheetwebversion.pdf))
 
-# Parking Services
-GMU offers supplemental parking to GMU students with a fairfax pass
-The link can be found [here:](https://form.jotform.com/242006003596145)
+# Access and Parking
+Please see [[Access-and-Parking]]
