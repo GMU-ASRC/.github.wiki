@@ -13,18 +13,21 @@ If you're new to the lab, check out [[Onboarding]].
 
 ## Spiking Neural Network (SNN) Swarm Defense
 Lead: **Kevin Z**  
+Repo: [GMU-ASRC/**neuroswarm**](https://github.com/GMU-ASRC/neuroswarm) | Simulator: [kenblu24/**RobotSwarmSimulator**](https://github.com/kenblu24/RobotSwarmSimulator)  
 Slack: `#farp` `#neuromorphic`
 
 Train SNNs for a defensive swarm playing against human adversaries.
 
 ## Human-Swarm Interaction (HSI) for Defense
 Lead: **Shantanu Bhattacharjee**  
+Repo: [shan002/**leader-assisted-swarm**](https://github.com/shan002/leader-assisted-swarm)
 Slack: `#farp`
 
 Design a leader robot (with sophisticated sensors) and follower robots (simple sensors) to work as a team against human adversaries.
 
 ## Game Design: AstroSwarm
 Lead: **Gagan "Adith" Manjunatha**  
+Repo: [GMU-ASRC/**astro-swarm**](https://github.com/GMU-ASRC/astro-swarm)  
 Slack: `#astroswarm`
 
 Designing a playable game to support simulation-heavy research projects like the ones above. The game
@@ -39,6 +42,7 @@ needed by the simulation teams.
 # Hardware-heavy Projects
 ## TurboPi
 Lead: **Kevin Zhu**  
+Repo: [GMU-ASRC/**turbopi**](https://github.com/GMU-ASRC/turbopi)  
 Slack: `#turbopi`
 
 Maintaining and improving the design and ease-of-use of a small (20cm) ground vehicle for use in swarm experiments.
@@ -52,6 +56,7 @@ Advanced Multi-robot system for validating sophisticated robot algorithms for QB
 ## Command and Control of Drone (Orb) Swarms
 Lead: **Kevin Zhu**  
 Key Personnel: TJ Fletcher, Luis Anchundia  
+Repo: [GMU-ASRC/**horis-controller**](https://github.com/GMU-ASRC/horis-controller)  
 Slack: `#drones-and-orbs`
 
 Implementing swarming behaviors on low-cost, no-GPS quadcopter platforms.
