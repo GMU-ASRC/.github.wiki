@@ -41,7 +41,7 @@ Zone 54285 - https://maps.app.goo.gl/xV5svC8owpbiCbCR6
 You can purchase a permit which will let you park in a garage for the whole semester.
 See: https://transportation.gmu.edu/arlington-campus/#arlington-students
 
-If you have a Fairfax General permit or higher, you can apply to convert your parking pass to an Arlington Vernon Smith garage (sometimes referred to as just "Smith garage") permit. See the <kbd><samp>Student Parking</samp> > <samp>Supplemental Parking Permits</samp></kbd> here: https://transportation.gmu.edu/arlington-campus/#arlington-students
+If you have a Fairfax General permit or higher, you can apply to _convert your parking pass to also work at Arlington Vernon Smith garage_ (sometimes referred to as just "Smith garage") permit. See the <kbd><samp>Student Parking</samp> > <samp>Supplemental Parking Permits</samp></kbd> here: https://transportation.gmu.edu/arlington-campus/#arlington-students:~:text=Parking%20for%20Fairfax%20and%20SciTech%20Campus%20Permit%20Holders
 
 <details><summary>Instructions for Vernon Smith Garage Parkers</summary>
 After your supplementary parking pass has been approved or if you have purchased a permit for the Smith garage, you will need to pick up your proximity access keycard in person. Visit the Mason Square Parking Services Office in Van Metre Hall, Room 219.
