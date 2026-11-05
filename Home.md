@@ -20,7 +20,7 @@ Train SNNs for a defensive swarm playing against human adversaries.
 
 ## Human-Swarm Interaction (HSI) for Defense
 Lead: **Shantanu Bhattacharjee**  
-Repo: [shan002/**leader-assisted-swarm**](https://github.com/shan002/leader-assisted-swarm)
+Repo: [shan002/**leader-assisted-swarm**](https://github.com/shan002/leader-assisted-swarm)  
 Slack: `#farp`
 
 Design a leader robot (with sophisticated sensors) and follower robots (simple sensors) to work as a team against human adversaries.
