@@ -69,9 +69,9 @@ Implementing swarming behaviors on low-cost, no-GPS quadcopter platforms.
 
 These projects are being worked on by undergraduate students connected to the lab.
 
-## Firefighting project
+##Arlington County Fire Department Live Fire Sensor Project
 
-One-sentence summary goes here
+Throwable device for capturing live fire data to provide updates in search and rescue operations.
 
 Key Students: Meah Chambers, Luis Anchundia
 
