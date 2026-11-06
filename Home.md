@@ -77,7 +77,7 @@ Key Students: Meah Chambers, Luis Anchundia
 
 ## YARR: Yet Another Research Robot
 
-One-sentence summary goes here
+A research robot focused on repairability, customization, and swarms research.
 
 Key Students: Logan Teyema
 
