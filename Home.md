@@ -69,7 +69,7 @@ Implementing swarming behaviors on low-cost, no-GPS quadcopter platforms.
 
 These projects are being worked on by undergraduate students connected to the lab.
 
-##Arlington County Fire Department Live Fire Sensor Project
+## Arlington County Fire Department Live Fire Sensor Project
 
 Throwable device for capturing live fire data to provide updates in search and rescue operations.
 
